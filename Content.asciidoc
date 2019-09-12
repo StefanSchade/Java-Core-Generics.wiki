@@ -7,4 +7,19 @@
 ** Favour Compiletime-errors over Runtime-errors
 * Avoid Code duplication
 
-===
+== Wording
+
+Raw Type is to be avoided, this means 
+
+diamond operator
+
+= first generic
+
+.
+[source, java]
+----
+class Store<T> {
+    private T item;
+...
+----
+
