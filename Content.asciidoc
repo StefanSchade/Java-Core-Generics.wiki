@@ -1,1 +1,10 @@
-tmp
+= Introduction
+
+== Motivation
+
+* Typesafety
+** Avoid casts
+** Favour Compiletime-errors over Runtime-errors
+* Avoid Code duplication
+
+===
