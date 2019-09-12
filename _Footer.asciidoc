@@ -8,5 +8,8 @@
 ==== Generics
 * https://www.udemy.com/course/introduction-to-generics-in-java/[_Introduction to Collections & Generics in Java_] https://www.udemy.com/user/holczerbalazs/[Balazs Holczer]
 
+https://docs.oracle.com/javase/tutorial/java/generics/index.html
+
+
 ---
 _lectures in italics_, Blogs non-italic
