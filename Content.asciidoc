@@ -9,7 +9,7 @@
 
 == Wording
 
-Raw Type is to be avoided, this means 
+Raw Type instantiation  is to be avoided, but it is legal
 
 diamond operator
 
