@@ -1,0 +1,3 @@
+Welcome to the Java-Core-Generics wiki!
+
+This will become a link page
