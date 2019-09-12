@@ -23,3 +23,17 @@ class Store<T> {
 ...
 ----
 
+T Type 
+K Key
+V Value
+just convention, others would be fine
+
+.
+[source, java]
+----
+class Hashtable<K,V> {
+    private K key;
+ private V value;
+...
+----
+
