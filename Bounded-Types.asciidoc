@@ -1,1 +1,11 @@
 ...
+
+== unbounded
+
+== upper bounds
+
+== lower bounds
+
+== multiple bounds
+
+https://docs.oracle.com/javase/tutorial/java/generics/bounded.html
