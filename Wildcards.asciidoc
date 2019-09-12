@@ -6,3 +6,5 @@
 == Upper Bounded Wildcards
 
 == Lower Bounded Wildcards
+
+not both at the same time
