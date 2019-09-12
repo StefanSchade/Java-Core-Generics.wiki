@@ -3,7 +3,7 @@
 == Motivation
 
 * Typesafety
-** Avoid casts
+** Avoid casts that were needed for Object-containers before Generics
 ** Favour Compiletime-errors over Runtime-errors
 * Avoid Code duplication
 
