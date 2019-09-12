@@ -6,7 +6,7 @@
 * https://www.baeldung.com/java-tutorial[Core Java Tutorial] https://www.baeldung.com/[Baeldung]
 
 ==== Generics
-* 
+* https://www.udemy.com/course/introduction-to-generics-in-java/[_Introduction to Collections & Generics in Java_] https://www.udemy.com/user/holczerbalazs/[Balazs Holczer]
 
 ---
 _lectures in italics_, Blogs non-italic
