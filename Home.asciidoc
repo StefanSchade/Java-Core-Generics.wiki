@@ -1,3 +1,9 @@
-Welcome to the Java-Core-Generics wiki!
+= Table of Contents
 
-This will become a link page
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/generic-classes[Generic Classes]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/generic-methods[Generic Methods]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/bounded-types[Bounded Types]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/wildcards[Wildcards]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/type-inferrence[Type Inferrence]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/type-erasure[Type Erasure]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/bridge-methods[Bridge Methods]
