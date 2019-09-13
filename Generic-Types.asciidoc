@@ -4,6 +4,23 @@
 
 * Typesafety
 ** Avoid casts that were needed for Object-containers before Generics
+
+.use of a raw list requires cast
+[source, java]
+----
+List list = new ArrayList();
+list.add("hello");
+String s = (String) list.get(0);
+----
+
+. use of a generic list does not require a cast
+[source, java]
+----
+List<String> list = new ArrayList<String>();
+list.add("hello");
+String s = list.get(0);   // no cast
+----
+
 ** Favour Compiletime-errors over Runtime-errors
 * Avoid Code duplication
 
