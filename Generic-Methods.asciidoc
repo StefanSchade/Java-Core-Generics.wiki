@@ -37,6 +37,6 @@ B: Integer Value: 3
 C: Double Value: 3.298798
 ----
 
-The use of the type parameters `A, B, C` demonstrates, that the use of `T, K, V` is a convention, but not enforced by the compiler. It is good practice to stick to the convention however. It is of course possible to use instance methods instead of static methods - just omit the `static` keyword.
+The use of the type parameters `A, B, C` demonstrates, that the use of `T, K, V` is a https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Types[convention], but not enforced by the compiler. It is good practice to stick to the convention however. It is of course possible to use instance methods instead of static methods - just omit the `static` keyword.
 
 A similar syntax is used for methods with returnvalues and these returnvalues can even be of generic type. Since we have no idea what kind of object will be specified as a return type we would not have a chance, to obtain a suitable object to return. Without  https://github.com/StefanSchade/Java-Core-Generics/wiki/Bounded-Types[bounds] we are limited to return one of the call parameters. Further examples see https://github.com/StefanSchade/Java-Core-Generics/blob/master/src/GenericMethods/GenericMethodDemonstration.java[GenericMethodDemonstration.java]
