@@ -1,9 +1,9 @@
 = Table of Contents
 
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki//Generic-Types[Generic Types]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Generic-Methods[Generic Methods]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Bounded-Types[Bounded Types]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Wildcards[Wildcards]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Type-Inferrence[Type Inferrence]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Type-Erasure[Type Erasure]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Bridge-Methods[Bridge Methods]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types[Generic Types]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods[Generic Methods]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Bounded-Types[Bounded Types]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Wildcards[Wildcards]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Type-Inferrence[Type Inferrence]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Type-Erasure[Type Erasure]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Bridge-Methods[Bridge Methods]
