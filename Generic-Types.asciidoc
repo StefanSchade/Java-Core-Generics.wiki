@@ -5,7 +5,7 @@
 Increased typesafety. Errors appear at compile time rather than at run time.   
 
 
-==Casts can be avoided
+== Casts can be avoided
 
 The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
 
@@ -31,9 +31,9 @@ The possibility to use Generics in user algorithms and data structures reduces c
 
 == Wording
 
-|-----
-|<>|diamond operator
-|-----
+|===
+| <> | diamond operator
+|===
 
 = a first generic class definition
 
