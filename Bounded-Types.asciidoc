@@ -7,7 +7,11 @@ that any Java class type can replace the generic type parameter. This use of gen
 
 An unbounded type dramatically limits what you can do with it in the code you declare. You have to expect any object, so you can just use the methods inherited from `java.lang.Object` on a generic parameter you received. Instantiating a new Object of the unknown type in your code is impossible as you have no way of knowing wether there is a public constructor at all.
 
-This is where bounds become important.
+* Bounds limit the choice of the generic type, thus allowing the developer of a generic entity some degree of knowledge, what kind of object he is dealing with.
+* Bounds apply to the generic type parameters.
+* There can be multiple bounds for one type parameter.
+
+We have seen that any non-trivial operation requires bounds, so they are necessary to design generic algorithms.
 
 == upper bounds
 
