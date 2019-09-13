@@ -19,10 +19,11 @@ public static <A, B, C> void staticGenericMethod(A a, B b, C c) {
 .it can be called as any other method, the compiler can infer the types from the actual parameters
 [source, java]
 ----
-        String string = "abc";
-        Integer integer = 3;
-        Double dbl = 3.298798;
-        GenericMethodDemonstration.staticGenericMethod(string, integer, dbl);----
+String string = "abc";
+Integer integer = 3;
+Double dbl = 3.298798;
+
+GenericMethodDemonstration.staticGenericMethod(string, integer, dbl);----
 ----
 
 .and produces the following output
