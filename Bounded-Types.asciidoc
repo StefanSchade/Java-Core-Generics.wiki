@@ -1,6 +1,11 @@
-...
+== unbounded types and motivation
 
-== unbounded
+The unrestricted declaration of a generic 
+https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types#a-first-generic-class-definition[class] or 
+https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods#example-of-a-generic-method[method] means
+that any Java class type can replace the generic type parameter. This use of generics is called **unbounded**.
+
+
 
 == upper bounds
 
