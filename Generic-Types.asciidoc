@@ -1,9 +1,13 @@
-= Introduction
+= Motivation
 
-== Motivation
+== Stronger type checks at compile time
 
-* Typesafety
-** Avoid casts that were needed for Object-containers before Generics
+Increased typesafety. Errors appear at compile time rather than at run time.   
+
+
+==Casts can be avoided
+
+The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
 
 .use of a raw list requires cast
 [source, java]
@@ -21,29 +25,31 @@ list.add("hello");
 String s = list.get(0);   // no cast
 ----
 
-** Favour Compiletime-errors over Runtime-errors
-* Avoid Code duplication
+== Avoid Code duplication
+
+The possibility to use Generics in user algorithms and data structures reduces code duplication
 
 == Wording
 
-Raw Type instantiation  is to be avoided, but it is legal
+|-----
+|<>|diamond operator
+|-----
 
-diamond operator
-
-= first generic
+= a first generic class definition
 
 .
 [source, java]
 ----
-class Store<T> {
-    private T item;
+class MyDataStructure<T> {
+    private T genericField;
 ...
 ----
 
-T Type 
-K Key
-V Value
-just convention, others would be fine
+The `T` is shorthand for Type, but could be any other character. Convention is to use the following Type placeholders:
+
+* **T** for Type 
+* **K** for Key
+* **V** for Value
 
 .
 [source, java]
@@ -53,4 +59,3 @@ class Hashtable<K,V> {
  private V value;
 ...
 ----
-
