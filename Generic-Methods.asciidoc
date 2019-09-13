@@ -1,0 +1,32 @@
+= Example of a Generic Method
+
+. A static generic method without return value
+[source, java]
+----
+     public static <A, B, C> void staticGenericMethod(A a, B b, C c) {
+
+        StringBuffer sb = new StringBuffer();
+        sb.append("Static Generic Method Called:\n");
+        sb.append("=============================\n\n");
+        sb.append("A: " + a.getClass().getSimpleName() + " Value: " + a.toString() + "\n");
+        sb.append("B: " + b.getClass().getSimpleName() + " Value: " + b.toString() + "\n");
+        sb.append("C: " + c.getClass().getSimpleName() + " Value: " + c.toString() + "\n");
+
+        System.out.println(sb);
+    }
+
+    public static <A, B, C> C staticGenericMethodwWithReturn(A a, B b, C c) {
+----
+
+.it can be called as any other method, the compiler can infer the types from the actual parameters
+[source, java]
+----
+        String string = "abc";
+        Integer integer = 3;
+        Double dbl = 3.298798;
+        GenericMethodDemonstration.staticGenericMethod(string, integer, dbl);----
+----
+
+The use of the type parameters `A, B, C` demonstrates, that the use of `T, K, V` is a convention, but not enforced by the compiler. It is of course possible to use instance methods instead of static methods - it is as simple as omitting the `static` keyword.
+
+The same syntax is used for methods with returnvalues and these returnvalues can even be of generic type. Since we have no idea what kind of object will be specified as a return type we would not have a chance, to obtain a suitable object to return. Without  url[bounds] we are limited to return one of the call parameters. See the [example code]
