@@ -5,7 +5,7 @@ https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types#a-first-g
 https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods#example-of-a-generic-method[method] means
 that any Java class type can replace the generic type parameter. This use of generics is called **unbounded**.
 
-An unbounded type dramatically limits what you can do with it in the code you declare. You have to expect any object, so you can just use the methods inherited from `java.lang.Object` on a generic parameter you received. Instantiating a new Object of the unknown type in your code is impossible as you have no way of knowing wether there is a public constructor at all.
+An unbounded type dramatically limits what you can do with it in the generic implementation. You have to expect any object, so you can just use the methods inherited from `java.lang.Object` on a generic parameter you received (this is, why `toString()` is such an ubiquitous https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods#example-of-a-generic-method[example]). Instantiating a new Object of the unknown type in your code is impossible as you have no way of knowing wether there is a public constructor at all.
 
 * Bounds limit the choice of the generic type, thus allowing the developer of a generic entity some degree of knowledge, what kind of object he is dealing with.
 * Bounds apply to the generic type parameters.
