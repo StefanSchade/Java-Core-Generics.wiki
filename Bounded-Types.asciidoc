@@ -15,17 +15,16 @@ Instantiating a new Object of the unknown type in your code is impossible as you
 
 We have seen that any non-trivial operation requires bounds, so they are necessary to design generic algorithms.
 
-=== Example: Adding Numbers
+=== Binding Types to Subclasses (Example: Adding Numbers)
+
+Taken from https://stackoverflow.com/questions/7037970/how-to-write-a-generic-method-for-adding-numbers[here].
 
 .look at the full class https://github.com/StefanSchade/Java-Core-Generics/blob/master/src/BoundedTypes/GenericNumberBound.java[here]
 [source, java]
 ----
 public class GenericNumberBound<T extends Number> {
-
     private T value;
-
 ...
-
     // add for primitive types
     public <T extends Number> Double add (T t) {
         return this.value.doubleValue() + t.doubleValue();
@@ -52,7 +51,9 @@ Without binding T to `extends Number` we would not have been able to call the in
 GenericNumberNoBound<JPanel> doesNotMakeSense = new GenericNumberNoBound<>(new JPanel());
 ----
 
-Taken from https://stackoverflow.com/questions/7037970/how-to-write-a-generic-method-for-adding-numbers[here].
+
+=== Binding Types to Interfaces (Example: Comparable)
+
 
 
 
