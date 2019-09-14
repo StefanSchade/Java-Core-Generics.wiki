@@ -97,6 +97,13 @@ produces a compile time error
 
 == multiple bounds
 
-first classes then interfaces
+Type parameters can have multiple bounds, format:
+
+[source, java]
+----
+<T extends B1 & B2 & B3>
+----
+
+classes have to appear before interfaces in the list 
 
 https://docs.oracle.com/javase/tutorial/java/generics/bounded.html
