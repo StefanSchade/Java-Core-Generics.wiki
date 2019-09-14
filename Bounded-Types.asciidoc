@@ -78,9 +78,7 @@ compare(1,2);
 compare("xyz","abc");
 ----
 
-results in 
-
-.output
+.results in the output
 [source, java]
 ----
 1 lesser than 2
@@ -96,6 +94,7 @@ ComparisonExample<JPanel> c3 = new ComparisonExample<>(new JPanel());
 -----
 
 produces a compile time error
+
 == multiple bounds
 
 first classes then interfaces
