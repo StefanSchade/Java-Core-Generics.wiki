@@ -42,6 +42,14 @@ public static void main(String[] args) {
 }
 ----
 
+Without binding T to `extends Number` we would not have been able to call the instance method `doubleValue()`, so we would not have been able to implement this. In addition an instantiation
+
+.Illustration of the problems without bounds, code is https://github.com/StefanSchade/Java-Core-Generics/blob/master/src/BoundedTypes/GenericNumberNoBound.java[here]
+[source, java]
+----
+GenericNumberNoBound<JPanel> doesNotMakeSense = new GenericNumberNoBound<>(new JPanel());
+----
+
 
 Taken from https://stackoverflow.com/questions/7037970/how-to-write-a-generic-method-for-adding-numbers[here].
 
