@@ -1,4 +1,4 @@
-== unbounded types and motivation
+== Unbounded Types ans Motivation for Type Binding
 
 The unrestricted declaration of a generic 
 https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types#a-first-generic-class-definition[class] or 
