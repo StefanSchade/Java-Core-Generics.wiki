@@ -21,4 +21,6 @@ We have seen that any non-trivial operation requires bounds, so they are necessa
 
 == multiple bounds
 
+first classes then interfaces
+
 https://docs.oracle.com/javase/tutorial/java/generics/bounded.html
