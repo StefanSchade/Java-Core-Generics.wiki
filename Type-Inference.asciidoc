@@ -2,3 +2,6 @@ At compile time the generic type is translated into an explicit type which is th
 
 The inference algorithm determines the types of the arguments and, if available, the type that the result is being assigned, or returned. Finally, the inference algorithm tries to find the most specific type that works with all of the arguments. 
 (Source: https://docs.oracle.com/javase/tutorial/java/generics/genTypeInference.html[Oracle's Documentation on Type Inference])
+
+
+**type witness**
