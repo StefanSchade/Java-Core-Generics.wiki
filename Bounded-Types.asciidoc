@@ -55,14 +55,47 @@ GenericNumberNoBound<JPanel> doesNotMakeSense = new GenericNumberNoBound<>(new J
 
 It is also possible to bind the generic type to an interface, thus restricting it to classes, which implement this interface.
 
+This creates a somewhat confusing syntax with two nested diamond operators:
 
+.static generic method with a parameter bound to the `comparable` interface
+[source, java]
+----
+public static <T extends Comparable<T>> void compare(T t1, T t2) {
+        if(t1.compareTo(t2)<0) {
+            System.out.println(t1.toString() + " lesser than " + t2.toString());
+        } else if (t1.compareTo(t2) == 0){
+            System.out.println(t1.toString() + " equal to " + t2.toString());
+        } else {
+            System.out.println(t1.toString() + " greater than " + t2.toString());
+        }
+    }
+----
 
-== upper bounds
+.call of the generic method with various types
+[source, java]
+----
+compare(1,2);
+compare("xyz","abc");
+----
 
+results in 
 
+.output
+[source, java]
+----
+1 lesser than 2
+xyz greater than abc
+----
 
-== lower bounds
+while calling it with a `JPane`
 
+.illegal call of generic method
+[source, java]
+-----
+ComparisonExample<JPanel> c3 = new ComparisonExample<>(new JPanel());
+-----
+
+produces a compile time error
 == multiple bounds
 
 first classes then interfaces
