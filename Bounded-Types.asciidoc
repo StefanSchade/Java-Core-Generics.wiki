@@ -13,6 +13,40 @@ An unbounded type dramatically limits what you can do with it in the code you de
 
 We have seen that any non-trivial operation requires bounds, so they are necessary to design generic algorithms.
 
+=== Example: Adding Numbers
+
+.look at the full class https://github.com/StefanSchade/Java-Core-Generics/blob/master/src/BoundedTypes/GenericNumberBound.java[here]
+[source, java]
+----
+public class GenericNumberBound<T extends Number> {
+
+    private T value;
+
+...
+
+    // add for primitive types
+    public <T extends Number> Double add (T t) {
+        return this.value.doubleValue() + t.doubleValue();
+    }
+----
+
+The code can be used to add a primitive type to an instance, note that autoboxing transforms the primitive type to a class type first, so the generic mechanism can work.
+.
+[source, java]
+----
+public static void main(String[] args) {
+    GenericNumberBound<Double> genDbl = new GenericNumberBound<>(3.923);
+    Double sum;
+    sum = genDbl.add(2);
+    System.out.println(sum);
+}
+----
+
+
+Taken from https://stackoverflow.com/questions/7037970/how-to-write-a-generic-method-for-adding-numbers[here].
+
+
+
 == upper bounds
 
 
