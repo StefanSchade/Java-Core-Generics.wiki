@@ -105,5 +105,3 @@ Type parameters can have multiple bounds, format:
 ----
 
 classes have to appear before interfaces in the list 
-
-=== https://docs.oracle.com/javase/tutorial/java/generics/bounded.html[A common missunderstanding with Generics and Inherritance]
