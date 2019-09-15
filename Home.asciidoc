@@ -3,6 +3,7 @@
 * https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types[Generic Types]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods[Generic Methods]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Bounded-Types[Bounded Types]
+* https://github.com/StefanSchade/Java-Core-Generics/wiki/Inheritance-and-Subtypes[Inheritance and Subtypes]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Wildcards[Wildcards]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Type-Inferrence[Type Inferrence]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Type-Erasure[Type Erasure]
