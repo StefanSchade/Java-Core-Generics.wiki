@@ -1,0 +1,8 @@
+See https://docs.oracle.com/javase/tutorial/java/generics/inheritance.html[Oracle doc]
+
+
+
+image:https://github.com/StefanSchade/Java-Core-Generics/blob/master/images/generics-subtypeRelationship.gif[]
+
+
+
