@@ -1,6 +1,12 @@
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
 == Syntax of a Generic Class Definition
 
-.
+.defining a simple generic class
 [source, java]
 ----
 class MyDataStructure<T> {
@@ -8,7 +14,7 @@ class MyDataStructure<T> {
 ...
 ----
 
-The `T` is shorthand for Type, but could be any other character. Convention is to use the following Type placeholders:
+The `T` is shorthand for **T**ype, but could be any other character. **Convention is to use the following Type placeholders**:
 
 * **T** for Type 
 * **K** for Key
