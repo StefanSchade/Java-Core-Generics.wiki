@@ -1,5 +1,6 @@
 = Table of Contents
 
+* https://github.com/StefanSchade/Java-Core-Generics/wiki//Motivation[Motivation]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki//Generic-Types[Generic Types]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Generic-Methods[Generic Methods]
 * https://github.com/StefanSchade/Java-Core-Generics/wiki/Bounded-Types[Bounded Types]
