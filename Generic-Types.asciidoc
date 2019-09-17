@@ -40,7 +40,7 @@ instead of implementing a certain algorithm for multiple types seperately, it ca
 = the generic class definition
 
 
-INFO: the operator `<>` is called "diamond" 
+TIP: the operator `<>` is called "diamond" 
 
 .
 [source, java]
