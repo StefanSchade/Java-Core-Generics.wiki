@@ -25,8 +25,8 @@ The `T` is shorthand for **T**ype, but could be any other character. **Conventio
 ----
 class Hashtable<K,V> {
     private K key;
- private V value;
-...
+    private V value;
+   ...
 ----
 
 
