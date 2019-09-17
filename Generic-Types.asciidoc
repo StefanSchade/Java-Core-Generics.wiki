@@ -29,5 +29,3 @@ class Hashtable<K,V> {
    ...
 ----
 
-
-TIP: the operator `<>` is called "diamond" 
