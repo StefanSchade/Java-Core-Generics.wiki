@@ -1,43 +1,4 @@
-:tip-caption: :bulb:
-:note-caption: :information_source:
-:important-caption: :heavy_exclamation_mark:
-:caution-caption: :fire:
-:warning-caption: :warning:
-
-= Motivation
-
-== Stronger type checks at compile time
-
-* Increased typesafety
-* Errors appear at compile time rather than at run time
-
-== avoid casts
-
-The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
-
-.use of a raw list requires cast
-[source, java]
-----
-List list = new ArrayList();
-list.add("hello");
-String s = (String) list.get(0);
-----
-
-. use of a generic list does not require a cast
-[source, java]
-----
-List<String> list = new ArrayList<String>();
-list.add("hello");
-String s = list.get(0);   // no cast
-----
-
-The bytecode of both code snipplets will look the same, Generics is purely a java compiler issue, the JVM does not know about it.
-
-== Avoid code duplication
-
-instead of implementing a certain algorithm for multiple types seperately, it can now be implemented as a generic
-
-= Generic Classes
+== Syntax of a Generic Class Definition
 
 .
 [source, java]
