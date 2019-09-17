@@ -9,7 +9,7 @@
 * Increased typesafety
 * Errors appear at compile time rather than at run time
 
-== avoid casts
+== Avoid `cast` operations
 
 The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
 
