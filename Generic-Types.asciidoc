@@ -17,7 +17,7 @@ class MyDataStructure<T> {
 ...
 ----
 
-== Naming Convention for Generic Types
+== Naming Convention for Generic Type Placeholders
 
 The `T` is shorthand for **T**ype, but could be any other character. **Convention is to use the following Type placeholders**:
 
