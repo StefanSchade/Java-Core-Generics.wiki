@@ -9,7 +9,7 @@
 
 == Example of a Generic Method
 
-. A static generic method without return value
+.A static generic method without return value
 [source, java]
 ----
 public static <A, B, C> void staticGenericMethod(A a, B b, C c) {
