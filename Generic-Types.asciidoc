@@ -2,10 +2,10 @@
 
 == Stronger type checks at compile time
 
-Increased typesafety. Errors appear at compile time rather than at run time.   
+* Increased typesafety
+* Errors appear at compile time rather than at run time
 
-
-== Casts can be avoided
+== avoid casts
 
 The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
 
@@ -25,17 +25,16 @@ list.add("hello");
 String s = list.get(0);   // no cast
 ----
 
-== Avoid Code duplication
+The bytecode of both code snipplets will look the same, Generics is purely a java compiler issue, the JVM does not know about it.
 
-The possibility to use Generics in user algorithms and data structures reduces code duplication
+== Avoid code duplication
 
-== Wording
+instead of implementing a certain algorithm for multiple types seperately, it can now be implemented as a generic
 
-|===
-| <> | diamond operator
-|===
+= the generic class definition
 
-= a first generic class definition
+
+INFO: the operator `<>` is called "diamond" 
 
 .
 [source, java]
