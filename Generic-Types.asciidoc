@@ -20,7 +20,7 @@ The `T` is shorthand for **T**ype, but could be any other character. **Conventio
 * **K** for Key
 * **V** for Value
 
-.
+.defining a Generic with two types
 [source, java]
 ----
 class Hashtable<K,V> {
