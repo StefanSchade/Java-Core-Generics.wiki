@@ -37,10 +37,7 @@ The bytecode of both code snipplets will look the same, Generics is purely a jav
 
 instead of implementing a certain algorithm for multiple types seperately, it can now be implemented as a generic
 
-= the generic class definition
-
-
-TIP: the operator `<>` is called "diamond" 
+= Generic Classes
 
 .
 [source, java]
@@ -64,3 +61,6 @@ class Hashtable<K,V> {
  private V value;
 ...
 ----
+
+
+TIP: the operator `<>` is called "diamond" 
