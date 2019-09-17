@@ -21,7 +21,7 @@ Instantiating a new Object of the unknown type in your code is impossible as you
 
 We have seen that any non-trivial operation requires bounds, so they are necessary to design generic algorithms.
 
-== Binding Types to Classes (Example: Adding Numbers)
+== Binding Types to Classes (class Number)
 
 Taken from https://stackoverflow.com/questions/7037970/how-to-write-a-generic-method-for-adding-numbers[here].
 
@@ -57,7 +57,7 @@ Without binding T to `extends Number` we would not have been able to call the in
 GenericNumberNoBound<JPanel> doesNotMakeSense = new GenericNumberNoBound<>(new JPanel());
 ----
 
-== Binding Types to an Interface (Example: Interface Comparable<T>)
+== Binding Types to an Interface (Interface Comparable<T>)
 
 It is also possible to bind the generic type to an interface, thus restricting it to classes, which implement this interface.
 
