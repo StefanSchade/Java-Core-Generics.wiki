@@ -1,10 +1,9 @@
+== Object Inheritance
+
 See https://docs.oracle.com/javase/tutorial/java/generics/inheritance.html[Oracle doc]
 
-= Object Inheritance
-
-The Java class hierachy puts Java objects into an "is a" relation. Ths every `Integer` is a `Number`.
-
-The counterintuitive thing is, that an Object of the type `List<Integer>` is **not** a `List<Number>`
+* The Java class hierachy puts Java objects into an "is a" relation. Ths every `Integer` is a `Number`.
+* Counterintuitively, an Object of the type `List<Integer>` is **not** a `List<Number>`
 
 .this method 
 [source, java]
@@ -21,7 +20,6 @@ someMethod(new LinkedList<Integer>()) { //compile time error!
     ...
 }
 ----
-
 
 image:https://github.com/StefanSchade/Java-Core-Generics/blob/master/images/generics-subtypeRelationship.gif[]
 
