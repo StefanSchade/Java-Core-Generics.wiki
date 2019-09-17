@@ -14,7 +14,7 @@ public static void someMethod(List<Number> numberList) {
 }
 ----
 
-.can not be called like that 
+.can **not** be called like that 
 [source, java]
 ----
 someMethod(new LinkedList<Integer>()) { //compile time error!
