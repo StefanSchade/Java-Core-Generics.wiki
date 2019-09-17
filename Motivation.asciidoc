@@ -4,12 +4,12 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-= Stronger type checks at compile time
+== Stronger type checks at compile time
 
 * Increased typesafety
 * Errors appear at compile time rather than at run time
 
-= Avoid `cast` operations
+== Avoid `cast` operations
 
 The use of Containers from `java.util.colection` required casts before the introduction of Generics. This "raw" use is still possible but disencouraged.
 
@@ -31,6 +31,6 @@ String s = list.get(0);   // no cast
 
 The bytecode of both code snipplets will look the same, Generics is purely a java compiler issue, the JVM does not know about it.
 
-= Avoid code duplication
+== Avoid code duplication
 
 instead of implementing a certain algorithm for multiple types seperately, it can now be implemented as a generic
