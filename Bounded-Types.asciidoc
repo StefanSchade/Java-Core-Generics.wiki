@@ -57,7 +57,7 @@ Without binding T to `extends Number` we would not have been able to call the in
 GenericNumberNoBound<JPanel> doesNotMakeSense = new GenericNumberNoBound<>(new JPanel());
 ----
 
-== Binding Types to an Interface (Example: Comparing generic objects)
+== Binding Types to an Interface (Example: Interface Comparable<T>)
 
 It is also possible to bind the generic type to an interface, thus restricting it to classes, which implement this interface.
 
@@ -101,7 +101,7 @@ ComparisonExample<JPanel> c3 = new ComparisonExample<>(new JPanel());
 
 produces a compile time error
 
-== multiple bounds
+== Types with Multiple Bounds
 
 Type parameters can have multiple bounds, format:
 
